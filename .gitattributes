@@ -1,0 +1,9 @@
+* text=auto
+**/jquery.js linguist-vendored=true
+**/slick.min.js linguist-vendored=true
+**/font-awesome.min.css linguist-vendored=true
+**/fonts/** linguist-vendored=true
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.mp4 binary
