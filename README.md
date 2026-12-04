@@ -34,20 +34,6 @@ A entrada está em [clone_perfil_insta/index.html](clone_perfil_insta/index.html
 
 ## Escopo e limitações
 
-Há pesquisa local dos exemplos e alternância de abas por mouse e teclado. Não há integração com o Instagram, login, edição de conta ou seguidores reais. Os números são dados demonstrativos do layout.
+Há pesquisa local dos exemplos e alternância de abas por mouse e teclado. Não há integração com o Instagram, login, edição de conta ou seguidores reais. Os números são dados demonstrativos do layout. O projeto é apresentado apenas como um estudo de interface.
 
-O projeto é apresentado como estudo de interface. O código original não tinha suíte de testes ou configuração de build. A manutenção posterior foi verificada em navegador, conforme o relatório. Veja [docs/VERIFICACAO.md](docs/VERIFICACAO.md).
 
-## Manutenção posterior
-
-Os ajustes de manutenção foram feitos em dezembro de 2026, sem alterar a data histórica do exercício. Foram corrigidas as abas exibidas simultaneamente, os fundos que escondiam as imagens e o layout móvel. As abas agora funcionam com teclado e a pesquisa filtra apenas os exemplos da aba ativa. Quatro imagens de gatos de exemplo foram acrescentadas, mantendo os GIFs originais e uma alternativa local quando não carregam.
-
-As imagens locais de demonstração são usadas como uma folha de quatro quadros via CSS; não representam obras licenciadas de um catálogo real.
-
-## Direitos e dependências
-
-Não foi localizada licença explícita do código autoral. Não foi aplicada uma licença ampla sobre material de terceiros. Instagram, logotipo, fotografia e GIFs conservam direitos dos respectivos titulares; não há afiliação declarada. Antes de reutilizar comercialmente ou hospedar uma demonstração pública, confirme os direitos de cada recurso. Consulte [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-
----
-
-[Voltar ao portfólio](https://github.com/Mario-Pelizon)
