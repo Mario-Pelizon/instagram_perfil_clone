@@ -213,3 +213,12 @@ section#marcacoes .publicacao-single{
     }
     .notifications-icons{padding-top:8px;}
 }
+/* Manutenção básica: uma aba por vez, imagens proporcionais e telas menores. */
+[hidden]{display:none!important}#igtv{display:block}
+section#salvos .publicacao-single,section#marcacoes .publicacao-single{background-color:#e7e7e7;background-image:url('../images/gatos-exemplo.png')!important}
+.publicacao-single{position:relative;overflow:hidden;background-size:cover;background-position:center;background-repeat:no-repeat}
+.publicacao-single img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.gato-exemplo{background-image:url('../images/gatos-exemplo.png');background-size:200% 200%!important}
+.line-feed{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}.single-line-name{border:0;background:transparent;font-family:inherit;padding:8px 0;color:#222}.single-line-name .line-marcacao,.single-line-name p{display:none!important}.single-line-name[aria-selected=true]{font-weight:700;border-top:2px solid #222}
+[role=tabpanel]>.center{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}[role=tabpanel] .clear{display:none}[role=tabpanel] .publicacao-single{width:100%;float:none;padding-top:100%}#search-status{padding-top:12px;padding-bottom:20px;color:#555}
+.single-line-name:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #2879c9;outline-offset:3px}
+@media(max-width:580px){.logo-header{width:45%}.logo-header img{max-width:150px}.notifications-icons{width:25%;margin-left:auto}.img-perfil-wraper{width:30%;padding:0 8px}.img-perfil{width:100%;padding-top:100%}.texto-perfil{width:70%}.nome-perfil span{font-size:20px;display:block;margin-bottom:10px}.nome-perfil a.btn-primario{margin-left:0}.nome-perfil a.icon{font-size:18px}.info-perfil p{font-size:13px;margin:4px 6px 4px 0}.perfil-descricao .center{padding:0 4%}.search{width:30%;padding-top:5px}.search-box{display:block}.search-box input{width:100%;min-width:0;text-align:left}.search-box i{display:none}.search-box input{padding:5px}.line-feed{gap:6px}.single-line-name{font-size:11px;margin:6px 4px}.feed{padding:32px 0!important}.publicacao-single{border-width:2px}.descricao-perfil{clear:both;padding-top:18px}.descricao-perfil p{line-height:1.5}}
