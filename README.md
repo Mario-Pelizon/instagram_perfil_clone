@@ -42,7 +42,7 @@ O projeto é apresentado como estudo de interface. O código original não tinha
 
 Os ajustes de manutenção foram feitos em dezembro de 2026, sem alterar a data histórica do exercício. Foram corrigidas as abas exibidas simultaneamente, os fundos que escondiam as imagens e o layout móvel. As abas agora funcionam com teclado e a pesquisa filtra apenas os exemplos da aba ativa. Quatro imagens de gatos de exemplo foram acrescentadas, mantendo os GIFs originais e uma alternativa local quando não carregam.
 
-As imagens locais de demonstração e são usadas como uma folha de quatro quadros via CSS; não representam obras licenciadas de um catálogo real.
+As imagens locais de demonstração são usadas como uma folha de quatro quadros via CSS; não representam obras licenciadas de um catálogo real.
 
 ## Direitos e dependências
 
